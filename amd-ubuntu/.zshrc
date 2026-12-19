@@ -111,11 +111,9 @@ alias ll='ls -alF'
 alias la='ls -A'
 alias ew='exit'
 alias cx='clear'
-alias chro='chromium --incognito'
-alias gchro='google-chrome --incognito'
-alias fire='firefox --private'
-alias bambu='~/program/downloaded/bambu'
-alias arduinoide='~/program/downloaded/arduinoide'
+alias nv='nvim'
+alias update='sudo apt update && sudo apt upgrade && flatpak update'
+alias cleanup='sudo apt autoremove && sudo apt autoclean'
 
 export PATH="$PATH:/opt/nvim/"
 
@@ -143,10 +141,8 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
-export PYENV_ROOT="$HOME/.pyenv"
-[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
-eval "$(pyenv init -)"
-
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
+
+. "$HOME/.local/bin/env"

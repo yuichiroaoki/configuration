@@ -91,7 +91,6 @@ fi
 alias ll='ls -alF'
 alias la='ls -A'
 alias l='ls -CF'
-alias nv='~/nvim.appimage'
 alias poetry='~/.local/share/pypoetry/venv/bin/poetry'
 alias ew='exit'
 alias cx='clear'
@@ -143,4 +142,8 @@ fi
 unset __conda_setup
 # <<< conda initialize <<<
 
+
+
+
 export STM32_PRG_PATH=/home/yuchi/program/downloaded/STMicroelectronics/STM32Cube/STM32CubeProgrammer/bin
+. "$HOME/.local/bin/env"

@@ -112,9 +112,8 @@ alias la='ls -A'
 alias nv='~/nvim.appimage'
 alias ew='exit'
 alias cx='clear'
-alias chro='chromium --incognito'
-alias gchro='google-chrome --incognito'
-alias fire='firefox --private'
+alias update='sudo apt update && sudo apt upgrade && flatpak update'
+alias cleanup='sudo apt autoremove && sudo apt autoclean'
 
 export TERM=xterm-256color
 
