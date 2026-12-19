@@ -112,7 +112,8 @@ alias la='ls -A'
 alias ew='exit'
 alias cx='clear'
 alias nv='nvim'
-alias update='sudo apt update && sudo apt upgrade -y && sudo apt autoclean && sudo apt autoremove && flatpak update -y'
+alias update='sudo apt update && sudo apt upgrade && flatpak update'
+alias cleanup='sudo apt autoremove && sudo apt autoclean'
 
 export PATH="$PATH:/opt/nvim/"
 
