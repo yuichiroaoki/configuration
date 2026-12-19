@@ -33,22 +33,8 @@ sh -c 'curl -fLo "${XDG_DATA_HOME:-$HOME/.local/share}"/nvim/site/autoload/plug.
 git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
 ~/.fzf/install
 
-# install nodejs
-cd ~
-curl -sL https://deb.nodesource.com/setup_16.x -o nodesource_setup.sh ;
-sudo bash nodesource_setup.sh
-sudo apt-get install -y nodejs ;
-
-sudo npm install -g yarn ;
-
-
-# copy config files
-cp ~/configuration/.zshrc ~/ ;
-cp ~/configuration/.bashrc ~/ ;
-
-
-sudo cp  ~/configuration/etc/vim/vimrc.*  /etc/vim/  ;
-mkdir -p  ~/.config/nvim && cp ~/configuration/init.vim ~/.config/nvim/init.vim ;
-cp ~/configuration/.tmux.conf ~/.tmux.conf  ;
-cp ~/configuration/.vimrc ~/.vimrc  ;
+sudo cp  ~/Documents/configuration/etc/vim/vimrc.*  /etc/vim/  ;
+mkdir -p  ~/.config/nvim && cp ~/Documents/configuration/init.vim ~/.config/nvim/init.vim ;
+cp ~/Documents/configuration/.tmux.conf ~/.tmux.conf  ;
+cp ~/Documents/configuration/.vimrc ~/.vimrc  ;
 
